@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/sheetalchaturvedi21/leetcode/tree/master/1071-greatest-common-divisor-of-strings) |
+| [1844-replace-all-digits-with-characters](https://github.com/sheetalchaturvedi21/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 ## Euclidean Algorithm
 |  |
 | ------- |
